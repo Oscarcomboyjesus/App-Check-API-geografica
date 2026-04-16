@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_gradient_animated_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/gradient_animated_background.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/layout_activity_main.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_checkout_button_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/checkout_button_background.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/layout_activity_register.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/layout/activity_register.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/layout_activity_login.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/layout_activity_splash.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_glass_button_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/glass_button_background.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_checkin_button_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/checkin_button_background.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/layout_activity_profile.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_glass_card_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/glass_card_background.xml"
+    },
+    {
+        "merged": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-merged_res-41:/drawable_animated_background.xml.flat",
+        "source": "/home/oscardjc/.gradle/daemon/8.2/com.hospital.attendance.app-main-43:/drawable/animated_background.xml"
+    },
+    {
+        "merged": "com.hospital.attendance.app-merged_res-41:/layout_activity_login.xml.flat",
+        "source": "com.hospital.attendance.app-main-43:/layout/activity_login.xml"
+    }
+]

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#1976D2</color>
+    <color name="accent_green">#388E3C</color>
+    <color name="accent_red">#D32F2F</color>
+    <color name="background_glass">#80FFFFFF</color>
+    <color name="background_glass_dark">#B3FFFFFF</color>
+    <color name="background_primary">#2196F3</color>
+    <color name="checkin_green">#4CAF50</color>
+    <color name="checkout_red">#F44336</color>
+    <color name="glass_dark">#E0E0E0</color>
+    <color name="glass_light">#F5F5F5</color>
+    <color name="glass_white">#FFFFFF</color>
+    <color name="primary_blue">#2196F3</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    <string name="app_name">H.DrR</string>
+    <string name="check_in">ENTRADA</string>
+    <string name="check_out">SALIDA</string>
+    <string name="checkin_notification">Entrada registrada</string>
+    <string name="checkin_success">Entrada registrada exitosamente</string>
+    <string name="checking_connection">Verificando conexión...</string>
+    <string name="checking_gps">Verificando GPS...</string>
+    <string name="checking_location">Verificando ubicación...</string>
+    <string name="checkout_notification">Salida registrada</string>
+    <string name="checkout_success">Salida registrada exitosamente</string>
+    <string name="connection_required">Conexión a internet requerida</string>
+    <string name="email">Email</string>
+    <string name="employee_id">Número de Empleado</string>
+    <string name="employee_number">Número de Empleado</string>
+    <string name="full_name">Nombre Completo</string>
+    <string name="gps_required">GPS requerido</string>
+    <string name="last_name">Apellidos</string>
+    <string name="location_error">Error al obtener ubicación</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_error">Error al iniciar sesión</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="name">Nombre</string>
+    <string name="notification_channel">Asistencia Hospitalaria</string>
+    <string name="outside_radius">Debes estar dentro del radio de 100m del hospital</string>
+    <string name="password">Contraseña</string>
+    <string name="profile">Perfil</string>
+    <string name="profile_title">Mi Perfil</string>
+    <string name="register_button">Registrarse</string>
+    <string name="register_link">¿No tienes cuenta? Regístrate</string>
+    <string name="register_success">Registro exitoso</string>
+    <string name="register_title">Registro</string>
+    <string name="user_email">Email</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/accent_blue</item>
+        <item name="colorAccent">@color/primary_blue</item>
+        <item name="android:windowBackground">@color/background_primary</item>
+    </style>
+    <style name="GlassButton">
+        <item name="android:background">@drawable/glass_button_background</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+    <style name="GlassCard">
+        <item name="android:background">@drawable/glass_card_background</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">8dp</item>
+    </style>
+    <style name="SplashTheme" parent="AppTheme">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

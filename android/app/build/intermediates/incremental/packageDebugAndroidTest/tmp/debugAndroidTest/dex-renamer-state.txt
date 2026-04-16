@@ -1,0 +1,4 @@
+#Wed Jan 14 21:47:53 CST 2026
+base.0=/home/oscardjc/Escritorio/apphospitalcheck/android/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

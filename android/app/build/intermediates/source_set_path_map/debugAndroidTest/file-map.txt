@@ -1,0 +1,4 @@
+com.hospital.attendance.test.app-androidTest-0 /home/oscardjc/Escritorio/apphospitalcheck/android/app/build/generated/res/resValues/androidTest/debug
+com.hospital.attendance.test.app-mergeDebugAndroidTestResources-1 /home/oscardjc/Escritorio/apphospitalcheck/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.hospital.attendance.test.app-mergeDebugAndroidTestResources-2 /home/oscardjc/Escritorio/apphospitalcheck/android/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.hospital.attendance.test.app-merged_res-3 /home/oscardjc/Escritorio/apphospitalcheck/android/app/build/intermediates/merged_res/debugAndroidTest
